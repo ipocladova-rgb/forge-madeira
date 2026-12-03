@@ -18,7 +18,7 @@
   "hero": {
     "eyebrow": "Forge Academy · expediție de business",
     "title": "Madeira",
-    "subtitle": "Cinci zile pe insula primăverii veșnice cu Anjela Gheorghița, proprietara brandului Mezellini",
+    "subtitle": "5 zile pe insula primăverii veșnice cu Anjela Gheorghița, proprietara brandului Mezellini",
     "dates": "9–13 iunie 2027",
     "place": "Funchal, Madeira",
     "group": "Grup de 12–20 de antreprenori",
@@ -54,14 +54,14 @@
     "eyebrow": "Pentru cine",
     "title": "Călătoria e pentru tine dacă…",
     "items": [
-      "Te cunosc în orașul tău, dar dincolo de el — nu, și nu știi care e următorul pas",
-      "Vânzările se țin pe tine personal și pe recomandări, iar brandul încă nu lucrează fără tine",
-      "Concurenții cu un produs mai slab vând mai scump — pentru că brandul lor e mai puternic",
-      "De mult nu ai ieșit din operațional și vrei să privești afacerea din afară",
-      "În jur sunt puțini oameni de calibrul tău cu care să discuți sincer despre creștere și greșeli",
-      "Vrei o odihnă din care te întorci cu decizii, nu doar cu bronz"
+      "Ești antreprenor, proprietar sau manager și vrei să duci brandul de la nivel local la nivel național",
+      "Contează pentru tine networkingul și un anturaj puternic — oameni de calibrul tău cu care să discuți sincer despre creștere",
+      "Cauți noi puncte de creștere și vrei să privești afacerea din afară",
+      "Vrei instrumente practice despre brand de la proprietara Mezellini, care a parcurs singură acest drum",
+      "Prețuiești gândirea strategică și schimbul de experiență cu alți antreprenori",
+      "Vrei să îmbini afacerile, călătoria și odihna într-un grup închis de până la 20 de oameni"
     ],
-    "outcome": "Pleci cu o hartă de creștere a brandului tău până la nivel național, lucrată cu Anjela Gheorghița, care a parcurs singură acest drum cu Mezellini, și cu un anturaj care te ține în formă și după călătorie.",
+    "outcome": "Business, călătorie, networking: workshop cu Anjela Gheorghița, un grup închis de antreprenori și o insulă unde se gândește mai larg. Te întorci cu idei pentru creșterea brandului și noi cunoștințe de afaceri.",
     "cta": "Vreau în grup"
   },
   "route": {

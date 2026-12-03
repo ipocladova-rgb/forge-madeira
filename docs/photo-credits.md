@@ -7,7 +7,7 @@
 | hero | https://unsplash.com/photos/jckN7KiMOXY | см. страницу (эндемик «гордость Мадейры», вершины над облаками) |
 | bay | https://unsplash.com/photos/I3GXE-zNcBA | Sofia Vila Flor |
 | funchal | https://unsplash.com/photos/0QuRAFdptjo | Dimitry B |
-| monte | https://unsplash.com/photos/ue7GkJ_kAd8 | Amina |
+| monte | https://unsplash.com/photos/-SSPWyJ4_oE | Balázs Gábor |
 | cliff | https://unsplash.com/photos/zydJ_ofYInE | Arnaud Steckle |
 | boats | https://unsplash.com/photos/Mc-URiIohwA | Mony Misheal |
 | peaks | https://unsplash.com/photos/8t9suFOw7uI | Colin Watts |
