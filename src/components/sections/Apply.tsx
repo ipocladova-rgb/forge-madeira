@@ -17,7 +17,7 @@ export function Apply({ dict, locale, now }: { dict: Dictionary; locale: Locale;
       <div className="mx-auto grid max-w-7xl gap-12 px-4 py-20 sm:py-28 lg:grid-cols-[1fr_1.1fr]">
         <div>
           <p className="eyebrow">{f.eyebrow}</p>
-          <h2 className="mt-4 text-[clamp(2.4rem,6vw,4.6rem)] font-bold uppercase leading-[0.95]">
+          <h2 className="rv mt-4 text-[clamp(2.4rem,6vw,4.6rem)] font-bold uppercase leading-[0.95]">
             {open ? f.title : f.closedTitle}
           </h2>
           <p className="mt-6 text-lg text-fg/85">{open ? f.lead : f.closed}</p>

@@ -4,6 +4,7 @@ import { locales } from "@/i18n/config";
 import { getDictionary, getLocale } from "@/i18n/dictionaries";
 import { SITE_URL } from "@/lib/site";
 import { CookieConsent } from "@/components/CookieConsent";
+import { RevealObserver } from "@/components/RevealObserver";
 import "../globals.css";
 
 const tektur = Tektur({ variable: "--font-tektur", subsets: ["latin", "latin-ext", "cyrillic"], weight: ["500", "600", "700"] });
@@ -38,6 +39,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
       <body className="min-h-dvh">
         {children}
         <CookieConsent dict={dict.cookies} />
+        <RevealObserver />
       </body>
     </html>
   );

@@ -18,3 +18,5 @@
 | pool | https://unsplash.com/photos/coastal-landscape-featuring-ocean-pool-cars-and-lush-greenery-fhstJW18G7o | elliott |
 
 Фото прошлых экспедиций и логотип — из материалов Forge (`~/business/forge/norway/img`, `~/business/forge/github-site/img`).
+
+Портрет Анжелы Георгица (`public/img/angela.jpg`) — вырезан из афиши Sales & Marketing Forum Europe Moldova (Bridge Makers, пост afisha.md в Facebook) по скриншоту Irena. Низкое исходное разрешение (240×300, увеличено до 640×800). **Заменить на оригинал от Анжелы и подтвердить права на использование.**

@@ -23,7 +23,7 @@ export function Price({ dict, locale, now }: { dict: Dictionary; locale: string;
     <section id="price" className="bg-paper text-coal">
       <div className="mx-auto max-w-7xl px-4 py-20 sm:py-28">
         <p className="eyebrow">{p.eyebrow}</p>
-        <h2 className="mt-4 text-[clamp(2.2rem,6vw,4.4rem)] font-bold uppercase leading-[0.95]">{p.title}</h2>
+        <h2 className="rv mt-4 text-[clamp(2.2rem,6vw,4.4rem)] font-bold uppercase leading-[0.95]">{p.title}</h2>
         {dblView.tier === "early" && (
           <p className="mt-6 inline-block bg-flame px-4 py-2 font-head text-sm font-semibold uppercase tracking-wider">
             {p.earlyBadge}
@@ -34,7 +34,7 @@ export function Price({ dict, locale, now }: { dict: Dictionary; locale: string;
           {rooms.map(({ room, title, note }) => {
             const v = getPriceView(room, now);
             return (
-              <div key={room} className="flex flex-col border border-paper-line bg-paper-2 p-8">
+              <div key={room} className="rv flex flex-col border border-paper-line bg-paper-2 p-8" style={{ "--d": room === "sgl" ? "0.15s" : "0s" } as React.CSSProperties}>
                 <h3 className="text-2xl font-bold uppercase">{title}</h3>
                 <p className="mt-2 text-paper-muted">{note}</p>
                 <div className="mt-8 flex flex-wrap items-baseline gap-x-4">

@@ -1,13 +1,20 @@
+import { expedition } from "@/config/expedition";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { Placeholder } from "../Placeholder";
 import { Logo } from "../Logo";
+import { Photo } from "../Photo";
 
 export function Author({ dict }: { dict: Dictionary }) {
   const a = dict.author;
   return (
     <section id="author" className="border-b border-line">
       <div className="mx-auto grid max-w-7xl gap-12 px-4 py-20 sm:py-28 lg:grid-cols-[0.9fr_1.1fr]">
-        {/* Портрет Анжелы пока не прислан — фирменная заглушка вместо фото. */}
+        {expedition.authorPhoto ? (
+          <div className="relative">
+            <Photo src={expedition.authorPhoto} alt={`${a.name} — ${a.role}`} className="aspect-[4/5]" sizes="(max-width: 1024px) 100vw, 45vw" />
+            <span aria-hidden className="absolute -bottom-3 -right-3 -z-10 h-full w-full border-2 border-flame" />
+          </div>
+        ) : (
         <div className="dots relative flex aspect-[4/5] items-end bg-coal-2 p-6">
           <Logo className="absolute right-6 top-6 w-20 text-line" />
           <span className="font-head text-[clamp(3rem,8vw,6rem)] font-bold uppercase leading-none text-line">AG</span>
@@ -15,9 +22,10 @@ export function Author({ dict }: { dict: Dictionary }) {
             <Placeholder label={a.photoPlaceholder} />
           </span>
         </div>
-        <div className="flex flex-col justify-center">
+        )}
+        <div className="rv flex flex-col justify-center">
           <p className="eyebrow">{a.eyebrow}</p>
-          <h2 className="mt-4 text-[clamp(2.4rem,6vw,4.6rem)] font-bold uppercase leading-[0.95]">{a.name}</h2>
+          <h2 className="rv mt-4 text-[clamp(2.4rem,6vw,4.6rem)] font-bold uppercase leading-[0.95]">{a.name}</h2>
           <p className="mt-4 font-head text-xl uppercase tracking-wider text-flame">{a.role}</p>
           {a.bio ? <p className="mt-6 text-lg text-fg/85">{a.bio}</p> : <p className="mt-6"><Placeholder label={a.bioPlaceholder} /></p>}
           <div className="mt-10 border border-line p-6">

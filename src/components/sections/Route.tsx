@@ -24,15 +24,15 @@ export function Route({ dict }: { dict: Dictionary }) {
       <div className="mx-auto max-w-7xl px-4 py-20 sm:py-28">
         <div className="max-w-3xl">
           <p className="eyebrow">{dict.route.eyebrow}</p>
-          <h2 className="mt-4 text-[clamp(2.2rem,6vw,4.4rem)] font-bold uppercase leading-[0.95]">{dict.route.title}</h2>
+          <h2 className="rv mt-4 text-[clamp(2.2rem,6vw,4.4rem)] font-bold uppercase leading-[0.95]">{dict.route.title}</h2>
           <p className="mt-4 text-lg text-fg/80">{dict.route.lead}</p>
         </div>
-        <figure className="mt-12 overflow-x-auto">
+        <figure className="route mt-12 overflow-x-auto">
           <svg viewBox="0 0 1000 420" className="min-w-[640px] w-full" role="img" aria-label={Object.values(labels).join(", ")}>
             <path d={ISLAND} fill="#163a44" stroke="#21505c" strokeWidth="2" />
-            <path d={PATH} fill="none" stroke="#ff7b09" strokeWidth="2.5" strokeDasharray="6 6" />
-            {POINTS.map((p) => (
-              <g key={p.key}>
+            <path d={PATH} fill="none" stroke="#ff7b09" strokeWidth="2.5" className="route-line" />
+            {POINTS.map((p, i) => (
+              <g key={p.key} className="route-pt" style={{ transitionDelay: `${0.4 + i * 0.22}s` }}>
                 <circle cx={p.x} cy={p.y} r="7" fill="#ff7b09" stroke="#0c2a33" strokeWidth="3" />
                 <text
                   x={p.x + p.dx}

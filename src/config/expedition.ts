@@ -10,6 +10,8 @@ export const expedition = {
   nights: 4,
   groupSize: { min: 12, max: 20 },
   hotel: { name: "Pestana Carlton Madeira Premium Ocean Resort", stars: 5 },
+  /** Портрет Анжелы: файл в public/img (например "/img/angela.jpg"). null — фирменная заглушка. */
+  authorPhoto: "/img/angela.jpg" as string | null,
 
   currency: "EUR",
   /** Ранняя цена действует до этого момента (не включительно): 31.03.2027 23:59 по Кишинёву. */

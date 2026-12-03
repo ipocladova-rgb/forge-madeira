@@ -6,8 +6,8 @@ export function Prep({ dict }: { dict: Dictionary }) {
     <section className="border-b border-line">
       <div className="mx-auto max-w-7xl px-4 py-20 sm:py-28">
         <p className="eyebrow">{p.eyebrow}</p>
-        <h2 className="mt-4 text-[clamp(2.2rem,6vw,4.4rem)] font-bold uppercase leading-[0.95]">{p.title}</h2>
-        <div className="mt-12 grid gap-px bg-line md:grid-cols-3">
+        <h2 className="rv mt-4 text-[clamp(2.2rem,6vw,4.4rem)] font-bold uppercase leading-[0.95]">{p.title}</h2>
+        <div className="rv mt-12 grid gap-px bg-line md:grid-cols-3">
           <div className="bg-coal p-6 sm:p-8">
             <h3 className="text-xl font-bold uppercase text-flame">{p.flightTitle}</h3>
             <p className="mt-4 text-fg/85">{p.flight}</p>

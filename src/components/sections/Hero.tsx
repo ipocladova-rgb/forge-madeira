@@ -8,7 +8,7 @@ export function Hero({ dict, locale, now }: { dict: Dictionary; locale: string; 
   const price = getPriceView("dbl", now);
   return (
     <section id="top" className="relative flex min-h-[calc(100svh-57px)] items-end overflow-hidden">
-      <Photo {...photos.hero} warm priority sizes="100vw" className="!absolute inset-0" />
+      <Photo {...photos.hero} warm priority reveal={false} sizes="100vw" className="anim-kenburns !absolute inset-0" />
       <div className="absolute inset-0 bg-gradient-to-t from-coal via-coal/55 to-coal/10" />
       <div className="relative mx-auto w-full max-w-7xl px-4 pb-12 pt-32 sm:pb-16">
         <p className="eyebrow anim-rise inline-block bg-coal/80 px-3 py-1.5">{dict.hero.eyebrow}</p>
@@ -22,7 +22,7 @@ export function Hero({ dict, locale, now }: { dict: Dictionary; locale: string; 
           <li>{dict.hero.group}</li>
         </ul>
         <div className="anim-rise mt-10 flex flex-wrap items-center gap-4">
-          <TrackLink href="#apply" event="click_cta" params={{ place: "hero" }} className="btn btn-flame">
+          <TrackLink href="#apply" event="click_cta" params={{ place: "hero" }} className="btn btn-flame anim-glow">
             {dict.hero.cta}
           </TrackLink>
           <a href="#program" className="btn btn-line">

@@ -7,7 +7,7 @@ export function Days({ dict }: { dict: Dictionary }) {
     <section id="program" className="bg-paper text-coal">
       <div className="mx-auto max-w-7xl px-4 py-20 sm:py-28">
         <p className="eyebrow">{dict.days.eyebrow}</p>
-        <h2 className="mt-4 text-[clamp(2.2rem,6vw,4.4rem)] font-bold uppercase leading-[0.95]">{dict.days.title}</h2>
+        <h2 className="rv mt-4 text-[clamp(2.2rem,6vw,4.4rem)] font-bold uppercase leading-[0.95]">{dict.days.title}</h2>
         <nav className="sticky top-[57px] z-10 -mx-4 mt-10 flex gap-2 overflow-x-auto bg-paper/95 px-4 py-3 backdrop-blur">
           {dict.days.items.map((d, i) => (
             <a
@@ -22,7 +22,7 @@ export function Days({ dict }: { dict: Dictionary }) {
         <ol className="mt-6 divide-y divide-paper-line border-y border-paper-line">
           {dict.days.items.map((d, i) => (
             <li key={i} id={`day-${i + 1}`} className="grid scroll-mt-32 gap-8 py-10 lg:grid-cols-[1fr_1.2fr]">
-              <div>
+              <div className="rv">
                 <p className="font-head text-sm uppercase tracking-widest text-flame">
                   {dict.days.dayLabel.replace("{n}", String(i + 1))} · {d.date}
                 </p>
@@ -41,6 +41,7 @@ export function Days({ dict }: { dict: Dictionary }) {
                   <Photo
                     key={p.src}
                     {...p}
+                    delay={j * 0.15}
                     sizes="(max-width: 1024px) 50vw, 30vw"
                     className={`aspect-[4/3] ${dayPhotos[i].length === 3 && j === 0 ? "col-span-2 aspect-[16/7]" : ""}`}
                   />
