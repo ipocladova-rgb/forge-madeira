@@ -33,7 +33,7 @@ export function Author({ dict }: { dict: Dictionary }) {
             <p className="mt-3 font-head text-2xl font-semibold leading-tight">{a.theme}</p>
           </div>
           <h3 className="mt-10 text-xs font-normal uppercase tracking-widest text-muted">{a.sessionsTitle}</h3>
-          <ul className="mt-4 grid gap-px bg-line sm:grid-cols-2">
+          <ul className={`mt-4 grid gap-px bg-line ${a.sessions.length > 1 ? "sm:grid-cols-2" : ""}`}>
             {a.sessions.map((s) => (
               <li key={s.title} className="bg-coal p-5">
                 <p className="text-sm text-flame">{s.when}</p>

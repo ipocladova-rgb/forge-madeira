@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Madeira 2027 — expediție de business cu Anjela Gheorghița | Forge Academy",
-    "description": "Expediție de business închisă Forge Academy în Madeira, 9–13 iunie 2027: două workshopuri cu Anjela Gheorghița, hotel Pestana Carlton 5*, munți, ocean și un anturaj puternic.",
+    "description": "Expediție de business închisă Forge Academy în Madeira, 9–13 iunie 2027: workshop cu Anjela Gheorghița despre cum să faci dintr-un brand local unul național, hotel Pestana Carlton 5*, munți, ocean și un anturaj puternic.",
     "ogAlt": "Expediția de business Forge Academy în Madeira"
   },
   "nav": {
@@ -29,14 +29,40 @@
   },
   "manifest": {
     "eyebrow": "Formatul",
-    "text": "Două dimineți — lucru pe afacerea ta cu Anjela Gheorghița. Restul timpului — oceanul, munți deasupra norilor și discuții cu oameni care își construiesc propria afacere.",
+    "text": "O dimineață — lucru intens pe brandul tău cu Anjela Gheorghița. Restul timpului — oceanul, munți deasupra norilor și discuții cu oameni care își construiesc propria afacere.",
     "facts": [
-      { "value": "5", "label": "zile" },
-      { "value": "2", "label": "workshopuri" },
-      { "value": "5*", "label": "hotel la ocean" },
-      { "value": "≤20", "label": "participanți" }
+      {
+        "value": "5",
+        "label": "zile"
+      },
+      {
+        "value": "1",
+        "label": "workshop cu Anjela"
+      },
+      {
+        "value": "5*",
+        "label": "hotel la ocean"
+      },
+      {
+        "value": "≤20",
+        "label": "participanți"
+      }
     ],
     "theme": "Tema: cum să transformi un brand local într-unul național. Puterea brandului"
+  },
+  "trigger": {
+    "eyebrow": "Pentru cine",
+    "title": "Călătoria e pentru tine dacă…",
+    "items": [
+      "Te cunosc în orașul tău, dar dincolo de el — nu, și nu știi care e următorul pas",
+      "Vânzările se țin pe tine personal și pe recomandări, iar brandul încă nu lucrează fără tine",
+      "Concurenții cu un produs mai slab vând mai scump — pentru că brandul lor e mai puternic",
+      "De mult nu ai ieșit din operațional și vrei să privești afacerea din afară",
+      "În jur sunt puțini oameni de calibrul tău cu care să discuți sincer despre creștere și greșeli",
+      "Vrei o odihnă din care te întorci cu decizii, nu doar cu bronz"
+    ],
+    "outcome": "Pleci cu o hartă de creștere a brandului tău până la nivel național, lucrată cu Anjela Gheorghița, care a parcurs singură acest drum cu Mezellini, și cu un anturaj care te ține în formă și după călătorie.",
+    "cta": "Vreau în grup"
   },
   "route": {
     "eyebrow": "Traseul",
@@ -63,27 +89,56 @@
       {
         "date": "9 iunie, miercuri",
         "title": "Sosirea",
-        "steps": ["Sosirea în Madeira", "Transfer la hotel", "Cazare", "Cină"]
+        "steps": [
+          "Sosirea în Madeira",
+          "Transfer la hotel",
+          "Cazare",
+          "Cină"
+        ]
       },
       {
         "date": "10 iunie, joi",
-        "title": "Workshopul 1 și Funchal",
-        "steps": ["09:00–13:00 — workshopul 1 cu Anjela Gheorghița", "Prânz", "Plimbare prin orașul vechi din Funchal", "Telecabina spre Monte și coborârea cu sănii tradiționale", "Cină"]
+        "title": "Funchal și Monte",
+        "steps": [
+          "Dimineață liberă la ocean",
+          "Prânz",
+          "Plimbare prin orașul vechi din Funchal",
+          "Telecabina spre Monte și coborârea cu sănii tradiționale",
+          "Cină"
+        ]
       },
       {
         "date": "11 iunie, vineri",
-        "title": "Workshopul 2 și coasta de sud",
-        "steps": ["09:00–13:00 — workshopul 2 cu Anjela Gheorghița", "Prânz", "Punctul panoramic Cabo Girão", "Câmara de Lobos", "Degustare de vin", "Cină de networking"]
+        "title": "Workshopul și coasta de sud",
+        "steps": [
+          "09:00–13:00 — workshop cu Anjela Gheorghița",
+          "Prânz",
+          "Punctul panoramic Cabo Girão",
+          "Câmara de Lobos",
+          "Degustare de vin",
+          "Cină de networking"
+        ]
       },
       {
         "date": "12 iunie, sâmbătă",
         "title": "Munții și nordul insulei",
-        "steps": ["Pico do Arieiro", "Ribeiro Frio", "Santana", "Porto da Cruz", "Seara — focurile de artificii Atlantic Festival (conform programului festivalului)"]
+        "steps": [
+          "Pico do Arieiro",
+          "Ribeiro Frio",
+          "Santana",
+          "Porto da Cruz",
+          "Seara — focurile de artificii Atlantic Festival (conform programului festivalului)"
+        ]
       },
       {
         "date": "13 iunie, duminică",
         "title": "Plecarea",
-        "steps": ["Dimineață liberă", "Eliberarea camerelor", "Transfer la aeroport", "Zborul de întoarcere"]
+        "steps": [
+          "Dimineață liberă",
+          "Eliberarea camerelor",
+          "Transfer la aeroport",
+          "Zborul de întoarcere"
+        ]
       }
     ]
   },
@@ -93,22 +148,30 @@
     "role": "Proprietara brandului Mezellini",
     "bio": "",
     "bioPlaceholder": "Biografia Anjelei",
-    "sessionsTitle": "Sesiuni",
+    "sessionsTitle": "Workshop",
     "sessions": [
-      { "when": "Ziua 2 · 10 iunie · 09:00–13:00", "title": "Workshopul 1", "topic": "" },
-      { "when": "Ziua 3 · 11 iunie · 09:00–13:00", "title": "Workshopul 2", "topic": "" }
+      {
+        "when": "Ziua 3 · 11 iunie · 09:00–13:00",
+        "title": "Puterea brandului",
+        "topic": ""
+      }
     ],
     "topicPlaceholder": "Tema workshopului",
-    "total": "2 workshopuri · 8 ore de lucru pe afacerea ta",
+    "total": "1 workshop · 4 ore de lucru pe afacerea ta",
     "photoPlaceholder": "Portretul Anjelei",
-    "themeLabel": "Tema workshopurilor",
+    "themeLabel": "Tema workshopului",
     "theme": "Cum să transformi un brand local într-unul național. Puterea brandului"
   },
   "stay": {
     "eyebrow": "Cazare",
     "title": "Pestana Carlton Madeira 5*",
     "lead": "Premium Ocean Resort pe malul Atlanticului, în Funchal. Patru nopți, 9–13 iunie.",
-    "facts": ["4 nopți", "Mic dejun inclus", "Vedere la ocean", "Aproape de centrul orașului Funchal"],
+    "facts": [
+      "4 nopți",
+      "Mic dejun inclus",
+      "Vedere la ocean",
+      "Aproape de centrul orașului Funchal"
+    ],
     "factsNote": ""
   },
   "price": {
@@ -131,7 +194,7 @@
       "Asigurare medicală",
       "Ghid profesionist",
       "Excursii conform programului",
-      "Două workshopuri de business cu Anjela Gheorghița"
+      "Workshop de business cu Anjela Gheorghița"
     ],
     "extraTitle": "Se achită separat",
     "extra": [
@@ -168,10 +231,24 @@
     "text": "Forge Academy este un proiect educațional din Chișinău pentru antreprenori și proprietari de afaceri. Adunăm un anturaj puternic și îl ducem acolo unde se gândește mai larg.",
     "pastTitle": "Expedițiile Forge",
     "past": [
-      { "img": "/img/exp-iceland.jpg", "title": "Islanda", "meta": "cu Evgheni Boico", "text": "Vulcani, ghețari, cascade, workshopuri de business și un anturaj puternic." },
-      { "img": "/img/exp-baku.jpg", "title": "Azerbaidjan", "meta": "cu Safar Mammadov", "text": "Baku, Gobustan, Șeki, workshopuri de business și networking." },
-      { "img": "/img/exp-barcelona.jpg", "title": "Catalonia", "meta": "cu Ruslan Cojocaru", "text": "Barcelona, Montserrat, workshopuri de business și networking." },
-      { "img": "/img/exp-norway.jpg", "title": "Norway Odyssey", "meta": "cu Evgheni Boico", "text": "De la Oslo la Bergen: fiorduri, cascade și workshopuri de business." }
+      {
+        "img": "/img/exp-iceland.jpg",
+        "title": "Islanda",
+        "meta": "cu Evgheni Boico",
+        "text": "Vulcani, ghețari, cascade, workshopuri de business și un anturaj puternic."
+      },
+      {
+        "img": "/img/exp-baku.jpg",
+        "title": "Azerbaidjan",
+        "meta": "cu Safar Mammadov",
+        "text": "Baku, Gobustan, Șeki, workshopuri de business și networking."
+      },
+      {
+        "img": "/img/exp-norway.jpg",
+        "title": "Norway Odyssey",
+        "meta": "mai 2027 · cu Evgheni Boico",
+        "text": "De la Oslo la Bergen: fiorduri, cascade și workshopuri de business."
+      }
     ]
   },
   "form": {
@@ -205,7 +282,10 @@
     "copied": "Copiat",
     "edit": "Modifică datele",
     "waMessage": "Bună ziua! Sunt {name} și vreau să rezerv un loc în expediția Madeira 9–13.06.2027. Cazare: {room}.",
-    "roomShort": { "dbl": "cameră dublă", "sgl": "cameră single" },
+    "roomShort": {
+      "dbl": "cameră dublă",
+      "sgl": "cameră single"
+    },
     "closedTitle": "Înscrierile s-au încheiat",
     "closed": "Urmărește noile expediții Forge Academy — scrie-ne și te anunțăm despre următoarea.",
     "contact": "Întrebări — la telefon sau pe WhatsApp"

@@ -3,6 +3,7 @@ import { getPageNow } from "@/lib/now";
 import { Header } from "@/components/sections/Header";
 import { Hero } from "@/components/sections/Hero";
 import { Manifest } from "@/components/sections/Manifest";
+import { Trigger } from "@/components/sections/Trigger";
 import { Route } from "@/components/sections/Route";
 import { Days } from "@/components/sections/Days";
 import { Author } from "@/components/sections/Author";
@@ -22,6 +23,7 @@ export default async function Page() {
       <main>
         <Hero dict={dict} locale={locale} now={now} />
         <Manifest dict={dict} />
+        <Trigger dict={dict} />
         <Route dict={dict} />
         <Days dict={dict} />
         <Author dict={dict} />
