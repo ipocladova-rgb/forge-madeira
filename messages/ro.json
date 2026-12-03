@@ -1,0 +1,239 @@
+{
+  "meta": {
+    "title": "Madeira 2027 — expediție de business cu Anjela Gheorghița | Forge Academy",
+    "description": "Expediție de business închisă Forge Academy în Madeira, 9–13 iunie 2027: două workshopuri cu Anjela Gheorghița, hotel Pestana Carlton 5*, munți, ocean și un anturaj puternic.",
+    "ogAlt": "Expediția de business Forge Academy în Madeira"
+  },
+  "nav": {
+    "label": "Secțiuni",
+    "program": "Program",
+    "author": "Autor",
+    "stay": "Hotel",
+    "price": "Preț",
+    "apply": "Înscriere",
+    "cta": "Rezervă",
+    "lang": "Limba",
+    "home": "Forge Academy, la început"
+  },
+  "hero": {
+    "eyebrow": "Forge Academy · expediție de business",
+    "title": "Madeira",
+    "subtitle": "Cinci zile pe insula primăverii veșnice cu Anjela Gheorghița, proprietara brandului Mezellini",
+    "dates": "9–13 iunie 2027",
+    "place": "Funchal, Madeira",
+    "group": "Grup de 12–20 de antreprenori",
+    "priceFrom": "de la {price}",
+    "earlyBadge": "Preț early-bird până la 31 martie",
+    "cta": "Rezervă un loc",
+    "more": "Vezi programul"
+  },
+  "manifest": {
+    "eyebrow": "Formatul",
+    "text": "Două dimineți — lucru pe afacerea ta cu Anjela Gheorghița. Restul timpului — oceanul, munți deasupra norilor și discuții cu oameni care își construiesc propria afacere.",
+    "facts": [
+      { "value": "5", "label": "zile" },
+      { "value": "2", "label": "workshopuri" },
+      { "value": "5*", "label": "hotel la ocean" },
+      { "value": "≤20", "label": "participanți" }
+    ],
+    "theme": "Tema: cum să transformi un brand local într-unul național. Puterea brandului"
+  },
+  "route": {
+    "eyebrow": "Traseul",
+    "title": "Insula de la ocean până la vârfuri",
+    "lead": "Funchal, stâncile coastei de sud, munții din centrul insulei și coasta de nord.",
+    "points": {
+      "funchal": "Funchal",
+      "monte": "Monte",
+      "caboGirao": "Cabo Girão",
+      "camara": "Câmara de Lobos",
+      "arieiro": "Pico do Arieiro",
+      "ribeiroFrio": "Ribeiro Frio",
+      "santana": "Santana",
+      "portoCruz": "Porto da Cruz"
+    },
+    "ocean": "Oceanul Atlantic",
+    "note": "Schemă, nu la scară"
+  },
+  "days": {
+    "eyebrow": "Programul",
+    "title": "Cinci zile pe rând",
+    "dayLabel": "Ziua {n}",
+    "items": [
+      {
+        "date": "9 iunie, miercuri",
+        "title": "Sosirea",
+        "steps": ["Sosirea în Madeira", "Transfer la hotel", "Cazare", "Cină"]
+      },
+      {
+        "date": "10 iunie, joi",
+        "title": "Workshopul 1 și Funchal",
+        "steps": ["09:00–13:00 — workshopul 1 cu Anjela Gheorghița", "Prânz", "Plimbare prin orașul vechi din Funchal", "Telecabina spre Monte și coborârea cu sănii tradiționale", "Cină"]
+      },
+      {
+        "date": "11 iunie, vineri",
+        "title": "Workshopul 2 și coasta de sud",
+        "steps": ["09:00–13:00 — workshopul 2 cu Anjela Gheorghița", "Prânz", "Punctul panoramic Cabo Girão", "Câmara de Lobos", "Degustare de vin", "Cină de networking"]
+      },
+      {
+        "date": "12 iunie, sâmbătă",
+        "title": "Munții și nordul insulei",
+        "steps": ["Pico do Arieiro", "Ribeiro Frio", "Santana", "Porto da Cruz", "Seara — focurile de artificii Atlantic Festival (conform programului festivalului)"]
+      },
+      {
+        "date": "13 iunie, duminică",
+        "title": "Plecarea",
+        "steps": ["Dimineață liberă", "Eliberarea camerelor", "Transfer la aeroport", "Zborul de întoarcere"]
+      }
+    ]
+  },
+  "author": {
+    "eyebrow": "Autoarea expediției",
+    "name": "Anjela Gheorghița",
+    "role": "Proprietara brandului Mezellini",
+    "bio": "",
+    "bioPlaceholder": "Biografia Anjelei",
+    "sessionsTitle": "Sesiuni",
+    "sessions": [
+      { "when": "Ziua 2 · 10 iunie · 09:00–13:00", "title": "Workshopul 1", "topic": "" },
+      { "when": "Ziua 3 · 11 iunie · 09:00–13:00", "title": "Workshopul 2", "topic": "" }
+    ],
+    "topicPlaceholder": "Tema workshopului",
+    "total": "2 workshopuri · 8 ore de lucru pe afacerea ta",
+    "photoPlaceholder": "Portretul Anjelei",
+    "themeLabel": "Tema workshopurilor",
+    "theme": "Cum să transformi un brand local într-unul național. Puterea brandului"
+  },
+  "stay": {
+    "eyebrow": "Cazare",
+    "title": "Pestana Carlton Madeira 5*",
+    "lead": "Premium Ocean Resort pe malul Atlanticului, în Funchal. Patru nopți, 9–13 iunie.",
+    "facts": ["4 nopți", "Mic dejun inclus", "Vedere la ocean", "Aproape de centrul orașului Funchal"],
+    "factsNote": ""
+  },
+  "price": {
+    "eyebrow": "Preț",
+    "title": "Prețul participării",
+    "perPerson": "de persoană",
+    "dbl": "Cameră dublă",
+    "dblNote": "loc într-o cameră pentru doi",
+    "sgl": "Cameră single",
+    "sglNote": "cameră doar pentru tine",
+    "onRequest": "Preț la cerere",
+    "earlyBadge": "Preț early-bird până la 31 martie 2027",
+    "fullFrom": "De la 1 aprilie — {price}",
+    "includedTitle": "Inclus",
+    "included": [
+      "Transfer aeroport – hotel – aeroport",
+      "Transferuri conform programului",
+      "Cazare la Pestana Carlton Madeira 5*, 4 nopți",
+      "Mic dejun",
+      "Asigurare medicală",
+      "Ghid profesionist",
+      "Excursii conform programului",
+      "Două workshopuri de business cu Anjela Gheorghița"
+    ],
+    "extraTitle": "Se achită separat",
+    "extra": [
+      "Biletele de avion",
+      "Prânzurile și cinele",
+      "Cheltuielile personale"
+    ],
+    "paymentTitle": "Cum rezervi",
+    "payment": "Pe site nu există plată online. După înscriere, managerul te contactează, răspunde la întrebări și îți trimite factura.",
+    "deposit": "Rezervarea locului — avans de {deposit}, restul până la {date}.",
+    "depositPlaceholder": "Mărimea avansului și termenul de achitare a restului",
+    "cta": "Rezervă un loc"
+  },
+  "prep": {
+    "eyebrow": "Înainte de călătorie",
+    "title": "Ce trebuie să știi",
+    "flightTitle": "Zborul",
+    "flight": "Nu există zboruri directe Chișinău – Funchal. Cel mai comod e cu o escală, de exemplu la Lisabona. Managerul te ajută să alegi zborul potrivit pentru transferul de grup.",
+    "weatherTitle": "Vremea în iunie",
+    "weather": "Ziua în jur de +20…+24 °C, seara mai răcoros. La munte, pe Pico do Arieiro (1818 m), e mult mai rece și vântos.",
+    "packTitle": "Ce să iei cu tine",
+    "pack": [
+      "Haine în straturi",
+      "Geacă de vânt sau fleece pentru munte",
+      "Încălțăminte comodă pentru plimbări",
+      "Costum de baie",
+      "Cremă de protecție solară și ochelari de soare",
+      "O ținută de seară pentru cina de networking"
+    ]
+  },
+  "about": {
+    "eyebrow": "Forge Academy",
+    "title": "Forjăm liderii viitorului",
+    "text": "Forge Academy este un proiect educațional din Chișinău pentru antreprenori și proprietari de afaceri. Adunăm un anturaj puternic și îl ducem acolo unde se gândește mai larg.",
+    "pastTitle": "Expedițiile Forge",
+    "past": [
+      { "img": "/img/exp-iceland.jpg", "title": "Islanda", "meta": "cu Evgheni Boico", "text": "Vulcani, ghețari, cascade, workshopuri de business și un anturaj puternic." },
+      { "img": "/img/exp-baku.jpg", "title": "Azerbaidjan", "meta": "cu Safar Mammadov", "text": "Baku, Gobustan, Șeki, workshopuri de business și networking." },
+      { "img": "/img/exp-barcelona.jpg", "title": "Catalonia", "meta": "cu Ruslan Cojocaru", "text": "Barcelona, Montserrat, workshopuri de business și networking." },
+      { "img": "/img/exp-norway.jpg", "title": "Norway Odyssey", "meta": "cu Evgheni Boico", "text": "De la Oslo la Bergen: fiorduri, cascade și workshopuri de business." }
+    ]
+  },
+  "form": {
+    "eyebrow": "Înscriere",
+    "title": "Rezervă un loc",
+    "lead": "Lasă datele de contact — managerul te va contacta, va răspunde la întrebări și îți va trimite factura pentru avans.",
+    "name": "Nume și prenume",
+    "phone": "Telefon",
+    "phoneHint": "De exemplu, +373 69 123 456",
+    "business": "Domeniul afacerii și rolul tău",
+    "optional": "opțional",
+    "room": "Cazare",
+    "comment": "Comentariu",
+    "consent": "Sunt de acord cu prelucrarea datelor personale conform",
+    "consentLink": "politicii de confidențialitate",
+    "submit": "Rezervă un loc",
+    "sending": "Se trimite…",
+    "errors": {
+      "name": "Indică numele",
+      "phone": "Verifică numărul de telefon",
+      "room": "Alege tipul de cazare",
+      "consent": "Este necesar acordul pentru prelucrarea datelor",
+      "tooLong": "Text prea lung"
+    },
+    "successTitle": "Cererea a fost primită",
+    "success": "Managerul te va contacta în curând. Ca să fie mai rapid, scrie-ne pe WhatsApp — mesajul e deja pregătit.",
+    "failTitle": "Nu am reușit să trimitem",
+    "fail": "Verifică conexiunea sau scrie-ne pe WhatsApp — datele cererii sunt deja în mesaj.",
+    "whatsapp": "Scrie pe WhatsApp",
+    "copy": "Copiază numărul",
+    "copied": "Copiat",
+    "edit": "Modifică datele",
+    "waMessage": "Bună ziua! Sunt {name} și vreau să rezerv un loc în expediția Madeira 9–13.06.2027. Cazare: {room}.",
+    "roomShort": { "dbl": "cameră dublă", "sgl": "cameră single" },
+    "closedTitle": "Înscrierile s-au încheiat",
+    "closed": "Urmărește noile expediții Forge Academy — scrie-ne și te anunțăm despre următoarea.",
+    "contact": "Întrebări — la telefon sau pe WhatsApp"
+  },
+  "footer": {
+    "privacy": "Politica de confidențialitate",
+    "cookies": "Setări cookie",
+    "rights": "Forge Academy, Chișinău"
+  },
+  "cookies": {
+    "title": "Cookie",
+    "text": "Cookie-urile necesare asigură funcționarea site-ului. Cu acordul tău, folosim și analitică și pixeli de publicitate, ca să înțelegem de unde vin vizitatorii și să afișăm reclame mai precise.",
+    "acceptAll": "Accept toate",
+    "rejectAll": "Doar necesare",
+    "settings": "Setează",
+    "save": "Salvează",
+    "necessary": "Necesare",
+    "necessaryNote": "mereu active",
+    "analytics": "Analitică (Google Analytics)",
+    "marketing": "Marketing (Meta Pixel)"
+  },
+  "privacy": {
+    "title": "Politica de confidențialitate",
+    "back": "← La pagina principală"
+  },
+  "placeholder": "PLACEHOLDER",
+  "notFound": {
+    "heading": "Pagina nu a fost găsită",
+    "back": "La pagina principală"
+  }
+}

@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+/* Брендбук Forge: уголь, бумага, раскалённый металл. Атлантика — глубокий сине-зелёный. */
+@theme inline {
+  --color-coal: #181615;
+  --color-coal-2: #211e1c;
+  --color-line: #36312e;
+  --color-paper: #efeeec;
+  --color-paper-2: #e4e1dd;
+  --color-paper-line: #d3cfca;
+  --color-paper-muted: #5c5753;
+  --color-fg: #f4f2ef;
+  --color-muted: #a39d97;
+  --color-flame: #ff7b09;
+  --color-heat: #ffa44a;
+  --color-ocean: #0c2a33;
+  --color-ocean-line: #21505c;
+  --font-head: var(--font-tektur), "Arial Narrow", Arial, sans-serif;
+  --font-text: var(--font-anonymous), ui-monospace, Menlo, Consolas, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 64px;
+  color-scheme: dark;
+}
+
+body {
+  background: var(--color-coal);
+  color: var(--color-fg);
+  font-family: var(--font-text);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-head);
+  line-height: 1;
+  text-wrap: balance;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-flame);
+  outline-offset: 3px;
+}
+
+.eyebrow {
+  font-size: 0.8125rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--color-flame);
+}
+
+/* Эффект Dotted из брендбука: точечный растр поверх фото, при наведении фото «остывает» в цвет. */
+.dots { position: relative; overflow: hidden; background: var(--color-coal-2); }
+.dots::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(circle, rgb(24 22 21 / 0.55) 0.9px, transparent 1.5px) 0 0 / 4px 4px;
+  transition: opacity 0.6s;
+}
+.dots img { filter: grayscale(0.85) contrast(1.05); transition: filter 0.8s, transform 1.2s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.dots:hover img, .dots.warm img { filter: none; }
+.dots:hover::after { opacity: 0.35; }
+.dots:hover img { transform: scale(1.03); }
+
+/* Кнопки */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 12px;
+  font: 600 0.9375rem/1 var(--font-head); letter-spacing: 0.06em; text-transform: uppercase;
+  text-decoration: none; cursor: pointer; padding: 17px 26px; border: 1px solid transparent;
+  position: relative; overflow: hidden; isolation: isolate; transition: color 0.25s, border-color 0.25s;
+}
+.btn::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  transform: translateY(101%); transition: transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.btn:hover::before { transform: none; }
+.btn:disabled { opacity: 0.6; cursor: progress; }
+.btn-flame { background: var(--color-flame); color: var(--color-coal); }
+.btn-flame::before { background: var(--color-paper); }
+.btn-line { border-color: currentColor; background: transparent; }
+.btn-line::before { background: var(--color-paper); }
+.btn-line:hover { color: var(--color-coal); border-color: var(--color-paper); }
+.btn-sm { padding: 11px 16px; font-size: 0.8125rem; }
+
+/* Плейсхолдер: виден только в dev-сборке (см. Placeholder.tsx) */
+.ph-mark {
+  display: inline-block; border: 1px dashed var(--color-flame); color: var(--color-flame);
+  padding: 2px 8px; font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase;
+}
+
+@keyframes rise { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: none; } }
+.anim-rise { animation: rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .anim-rise { animation: none; }
+  .dots img, .btn::before { transition: none; }
+}
